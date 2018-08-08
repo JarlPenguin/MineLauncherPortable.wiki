@@ -1,4 +1,3 @@
-# FAQ (Frequently Asked Questions)
 <strong>WIP (work in progress)</strong>
 
 <strong>Q: Does this launcher work without Java?</strong>
